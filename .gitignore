@@ -1,3 +1,6 @@
 phrases.py
 *.png
+output
 *.ttf
+.DS_Store
+output.pdf
